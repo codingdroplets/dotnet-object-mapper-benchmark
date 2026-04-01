@@ -38,10 +38,6 @@
 /tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Microsoft.Extensions.Logging.Abstractions.dll
 /tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Microsoft.Extensions.Options.dll
 /tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Microsoft.Extensions.Primitives.dll
-/tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Microsoft.IdentityModel.Abstractions.dll
-/tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Microsoft.IdentityModel.JsonWebTokens.dll
-/tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Microsoft.IdentityModel.Logging.dll
-/tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Microsoft.IdentityModel.Tokens.dll
 /tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Perfolizer.dll
 /tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Pragmastat.dll
 /tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/bin/Release/net10.0/Riok.Mapperly.Abstractions.dll
@@ -55,3 +51,4 @@
 /tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/obj/Release/net10.0/ObjectMapperBenchmark.pdb
 /tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/obj/Release/net10.0/ObjectMapperBenchmark.genruntimeconfig.cache
 /tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/obj/Release/net10.0/ref/ObjectMapperBenchmark.dll
+/tmp/dotnet-object-mapper-benchmark/src/ObjectMapperBenchmark/obj/Release/net10.0/ObjectMapperBenchmark.sourcelink.json

@@ -8,7 +8,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AutoMapper" Version="16.1.1" />
+    <!-- AutoMapper 13.x is the last MIT-licensed version. The NU1903 advisory (GHSA-rvv3-g6hj-g44x)
+         relates to uncontrolled recursion on self-referential types. This benchmark uses simple,
+         non-recursive DTOs so the vulnerability does not apply here. -->
+    <PackageReference Include="AutoMapper" Version="13.0.1">
+      <NoWarn>NU1903</NoWarn>
+    </PackageReference>
     <PackageReference Include="BenchmarkDotNet" Version="0.15.8" />
     <PackageReference Include="Mapster" Version="10.0.6" />
     <PackageReference Include="Riok.Mapperly" Version="4.3.1" />

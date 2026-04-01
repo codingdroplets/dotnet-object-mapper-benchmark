@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ObjectMapperBenchmark")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1db73d5b031f17d3d94ddf933be5b37c0d013d30")]
 [assembly: System.Reflection.AssemblyProductAttribute("ObjectMapperBenchmark")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ObjectMapperBenchmark")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

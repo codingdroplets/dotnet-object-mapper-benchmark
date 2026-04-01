@@ -18,9 +18,7 @@ public class NestedMapBenchmark
     public void GlobalSetup()
     {
         // Initialize AutoMapper
-        var cfg = new MapperConfigurationExpression();
-        cfg.AddProfile<AutoMapperProfile>();
-        var mapperConfig = new MapperConfiguration(cfg, null);
+        var mapperConfig = new MapperConfiguration(c => c.AddProfile<AutoMapperProfile>());
         _autoMapper = new Mapper(mapperConfig);
 
         // Initialize Mapster

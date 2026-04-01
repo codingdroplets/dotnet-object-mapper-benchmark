@@ -17,10 +17,8 @@ public class SimpleMapBenchmark
     [GlobalSetup]
     public void GlobalSetup()
     {
-        // Initialize AutoMapper using MapperConfigurationExpression pattern
-        var cfg = new MapperConfigurationExpression();
-        cfg.AddProfile<AutoMapperProfile>();
-        var mapperConfig = new MapperConfiguration(cfg, null);
+        // Initialize AutoMapper
+        var mapperConfig = new MapperConfiguration(c => c.AddProfile<AutoMapperProfile>());
         _autoMapper = new Mapper(mapperConfig);
 
         // Initialize Mapster (register global mappings)
