@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+*.user
+*.suo
+.vs/
+BenchmarkDotNet.Artifacts/
+
+# NuGet
+*.nupkg
+packages/
+
+# Rider/VS Code
+.idea/
+.vscode/
