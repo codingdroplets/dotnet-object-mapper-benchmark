@@ -1,6 +1,7 @@
 using AutoMapper;
 using BenchmarkDotNet.Attributes;
 using BenchmarkDotNet.Order;
+using FusionMapper;
 using Mapster;
 using ObjectMapperBenchmark.Mappers;
 using ObjectMapperBenchmark.Models;
@@ -44,6 +45,12 @@ public class CollectionMapBenchmark
     public List<OrderDto> MapWithMapperly()
     {
         return _orders.Select(OrderMapper.Map).ToList();
+    }
+
+    [Benchmark]
+    public List<OrderDto> MapWithFusionMapper()
+    {
+        return _orders.Map().To<List<OrderDto>>();
     }
 
     private List<Order> CreateTestOrders(int count)
